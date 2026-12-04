@@ -1,4 +1,12 @@
-## Hi there 👋
+## Vaasu Changotra // CptChangotra 🦾
+
+**5th Semester BSc Informatik Student & Programming Tutor @ Saarland University**  
+Open to Werkstudent / SWE / AI Engineering roles
+
+- **Passionate about**: Open Source Software, macOS Applications, Systems Programming & Agentic Engineering
+- **Tech Stack**: Swift · Rust · Java/Kotlin (Spring Boot) · C · Python
+- **Currently Working on**: Finishing my Bachelor's & contributing to OSS ([`vorssaint-utils`](https://github.com/vorssaint/vorssaint-utils)) in free time
+- **btw**: lifts, runs, reads, yaps & has an active social life
 
 <!--
 **CptChangotra/CptChangotra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
