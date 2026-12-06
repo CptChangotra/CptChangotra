@@ -4,7 +4,7 @@
 Open to Werkstudent / SWE / AI Engineering roles
 
 - **Passionate about**: Open Source Software, macOS Applications, Systems Programming & Agentic Engineering
-- **Tech Stack**: Swift · AI-Harness · Rust · Java/Kotlin (Spring Boot) · C · Python
+- **Tech Stack**: Swift · AI-Harnesses · Rust · Java/Kotlin (Spring Boot) · C · Python
 - **Currently Working on**: Finishing my Bachelor's & contributing to OSS in free time
 - **btw**: lifts, runs, reads, yaps & has an active social life
 
