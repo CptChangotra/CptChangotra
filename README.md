@@ -1,6 +1,6 @@
 ## Vaasu Changotra // CptChangotra 🦾
 
-**5th Semester BSc Informatik Student & Programming Tutor @ Saarland University**  
+**5th Semester B.Sc. Informatik Student & Programming Tutor @ Saarland University**  
 Open to Werkstudent / SWE / AI Engineering roles
 
 - **Passionate about**: Open Source Software, macOS Applications, Systems Programming & Agentic Engineering
