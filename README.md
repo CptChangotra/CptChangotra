@@ -5,7 +5,7 @@ Open to Werkstudent / SWE / AI Engineering roles
 
 - **Passionate about**: Open Source Software, macOS Applications, Systems Programming & Agentic Engineering
 - **Tech Stack**: Swift · AI-Harnesses · Rust · Java/Kotlin (Spring Boot) · C · Python
-- **Currently Working on:** Finishing my Bachelor's, <a href="https://github.com/CptChangotra/PreviewPlusPlus"><img src="https://img.shields.io/badge/Preview++-21262d?style=flat-square&logo=github" alt="Preview++" align="absmiddle" height="18"></a> and AI Engineering
+- **Currently Working on:** Finishing my Bachelor's, <a href="https://github.com/CptChangotra/PreviewPlusPlus"><img src="https://img.shields.io/badge/Preview++-21262d?style=flat-square&logo=github" alt="Preview++" align="absmiddle" height="18"></a> and <a href="https://github.com/CptChangotra/CptAI"><img src="https://img.shields.io/badge/AI%20Engineering-21262d?style=flat-square&logo=github" alt="CptAI" align="absmiddle" height="18"></a>
 - **btw**: lifts, runs, reads, yaps & has an active social life
 
 <!--
